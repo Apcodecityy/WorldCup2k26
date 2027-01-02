@@ -8,7 +8,7 @@ window.__MATCHES_DATA__ = {
     "Canada",
     "Mexico"
   ],
-  "lastUpdated": "2027-01-01",
+  "lastUpdated": "2027-01-02",
   "matches": [
     {
       "id": 1,
